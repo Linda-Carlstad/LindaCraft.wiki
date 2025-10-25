@@ -19,3 +19,5 @@
 | [EssentialsXDiscord](https://essentialsx.net/downloads.html) | 2.22.0-dev+41-bb47c45 | 1.21 |
 | [EssentialsXDiscordLink](https://essentialsx.net/downloads.html) | 2.22.0-dev+41-bb47c45 | 1.21 (Not 1.21.10) |
 | [DecentHolograms](https://www.spigotmc.org/resources/decentholograms-1-8-1-21-10-papi-support-no-dependencies.96927/) | 1.9.8 | 1.21.10 |
+| [Dynmap](https://www.curseforge.com/minecraft/bukkit-plugins/dynmap/files/all?page=1&pageSize=20&showAlphaFiles=hide) | 3.7-beta-10 | 1.21.7
+| [Dynmap-Worldguard](https://dev.bukkit.org/projects/dynmap-worldguard) | 1.2 | 1.14 (works for 1.21.6)
