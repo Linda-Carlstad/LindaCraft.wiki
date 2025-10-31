@@ -1,9 +1,9 @@
-| Plugin Name     | Current Version | Supported version | Permission & Commands |
-| ------------- | ------------- | ------------- |------------- |
-| [znpcs](https://www.spigotmc.org/resources/znpcs.80940/) | 5.2 | 1.21.6 |
+| Plugin Name     | Current Version | Supported version | Permission & Commands | Source Code |
+| ------------- | ------------- | ------------- |------------- | ------------- |
+| [znpcs](https://www.spigotmc.org/resources/znpcs.80940/) | 5.2 | 1.21.6 | | [code](https://github.com/gonalez/znpcs)
 | [Worldguard](https://dev.bukkit.org/projects/worldguard/files) | 7.0.14-dist | 1.21.5-1.21.10 |
 | [Worldedit](https://dev.bukkit.org/projects/worldedit/files) | 7.3.16 | 1.21.3-1.21.8 |
-| [Vault](https://www.spigotmc.org/resources/vault.34315/) | 1.7.3 | 1.17 (no errors on 1.21.10) |
+| [Vault](https://www.spigotmc.org/resources/vault.34315/) | 1.7.3 | 1.17 (no errors on 1.21.10) | | [code](https://github.com/milkbowl/Vault)
 | [UltimateAutoRestart](https://www.spigotmc.org/resources/1-8-8-1-21-8-ultimateautorestart-need-an-autorestart-plugin-grab-the-best-one-today.64414/) | 2025.07.a | 1.21.8 |
 | [TAB](https://www.spigotmc.org/resources/tab-1-7-x-1-21-10.57806/) | 5.3.2 | 1.21.10 |
 | [ServerListPlus](https://www.spigotmc.org/resources/serverlistplus.241/) | 3.5.0 (Universal) | 1.8.3 - 1.20.1+ |
