@@ -1,3 +1,4 @@
+This is the docker compose file we use of the server
 ```dockerfile
 services:
   lindacraft-server:
