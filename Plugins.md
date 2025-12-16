@@ -1,4 +1,4 @@
-| Plugin Name     | Current Version | Supported version | Permission & Commands | Source Code |
+| Plugin Name     | Current Version | Supported version | Other | Source Code |
 | ------------- | ------------- | ------------- |------------- | ------------- |
 | [znpcs](https://www.spigotmc.org/resources/znpcs.80940/) | 5.2 | 1.21.6 | | [code](https://github.com/gonalez/znpcs)
 | [Worldguard](https://dev.bukkit.org/projects/worldguard/files) | 7.0.14-dist | 1.21.5-1.21.10 |
@@ -24,3 +24,4 @@
 | [Grief Prevention](https://dev.bukkit.org/projects/grief-prevention/files/7072444) | 16.18.5 | 1.21-1.21.9 | [permissions and commands](https://dev.bukkit.org/projects/grief-prevention/pages/command-and-permissions-reference) |
 | [Grief Prevention Dynmap](https://dev.bukkit.org/projects/dynmap-griefprevention) | 0.8 | 1.8.1 |
 | [CoreProtect CE](https://www.patreon.com/cw/coreprotect) | 23.0 | 1.16-1.21.8 | [permissions](https://docs.coreprotect.net/permissions/) [commands](https://docs.coreprotect.net/commands/)
+| [MCDash](https://www.spigotmc.org/resources/mcdash-%E2%9C%96-simple-minecraft-dashboard-beta.110687/) | 1.1.7 | 1.20 | [docs](https://mcdash.gnm.dev/docs/intro) | [code](https://github.com/gnmyt/MCDash)
